@@ -4,7 +4,52 @@ st.set_page_config(
     page_title="AI Weather Prediction Bot",
     page_icon="🌦️"
 )
+# Dusk Gradient Theme
+st.markdown("""
+<style>
+.stApp {
+    background: linear-gradient(
+        135deg,
+        #86CFA5,
+        #A78BFA,
+        #1D4ED8,
+        #DC2626,
+        #F97316,
+        #FACC15,
+        #9F1239,
+        #0F766E,
+        #DC2626
+    );
+    background-attachment: fixed;
+}
 
+h1, h2, h3, p, label, .stMarkdown {
+    color: white !important;
+}
+
+.stNumberInput input {
+    background-color: rgba(255,255,255,0.92);
+    color: #172033 !important;
+    border-radius: 10px;
+}
+
+.stButton button {
+    background: linear-gradient(
+        90deg, #A78BFA, #DB2777, #F97316
+    );
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 10px 25px;
+    font-weight: bold;
+}
+
+.stButton button:hover {
+    border: 2px solid white;
+    color: white;
+}
+</style>
+""", unsafe_allow_html=True)
 st.title("🌦️ AI Weather Prediction Bot")
 st.write("Enter the current weather details below.")
 
