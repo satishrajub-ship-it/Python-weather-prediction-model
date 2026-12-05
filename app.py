@@ -53,7 +53,7 @@ if st.button("Predict Weather"):
         "not a scientifically validated weather forecast."
     )
 import streamlit as st
-st.markdown(""
+st.markdown"""
 st.subheader("🌡️ Enter Weather Details")
 
 temperature = st.number_input(
