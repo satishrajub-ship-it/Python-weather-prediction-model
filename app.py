@@ -53,42 +53,39 @@ if st.button("Predict Weather"):
         "not a scientifically validated weather forecast."
     )
 import streamlit as st
-# Custom website design
 st.markdown("""
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
 
-html, body, [class*="css"] {
-    font-family: 'Poppins', sans-serif;
-}
-
 .stApp {
     background: linear-gradient(135deg, #071A36, #123B65);
-    color: white;
+    color: #FFFFFF;
 }
 
-h1, h2, h3, p, label {
-    color: white !important;
+html, body, [class*="css"] {
+    font-family: 'Poppins', sans-serif;
+    color: #FFFFFF !important;
+}
+
+h1, h2, h3, p, label, span {
+    color: #FFFFFF !important;
 }
 
 .stNumberInput input {
-    background-color: #EAF3FF;
-    color: #071A36;
-    border-radius: 10px;
+    background-color: #FFFFFF !important;
+    color: #071A36 !important;
 }
 
 .stButton button {
-    background: #2196F3;
-    color: white;
+    background-color: #2196F3 !important;
+    color: #FFFFFF !important;
     border-radius: 12px;
-    border: none;
-    padding: 10px 25px;
     font-weight: 600;
 }
 
-.stButton button:hover {
-    background: #00BCD4;
-    color: white;
+[data-testid="stMetricValue"] {
+    color: #FFFFFF !important;
 }
+
 </style>
 """, unsafe_allow_html=True)
