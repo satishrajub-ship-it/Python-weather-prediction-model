@@ -58,17 +58,17 @@ st.markdown("""
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
 
 .stApp {
-    background: linear-gradient(135deg, #071A36, #123B65);
+    background: linear-gradient(207deg, #071A36, #173B65);
     color: #FFFFFF;
 }
 
 html, body, [class*="css"] {
     font-family: 'Poppins', sans-serif;
-    color: #FFFFFF !important;
+    color: #FFFFF !important;
 }
 
 h1, h2, h3, p, label, span {
-    color: #FFFFFF !important;
+    color: #FFFFFFF !important;
 }
 
 .stNumberInput input {
@@ -84,7 +84,7 @@ h1, h2, h3, p, label, span {
 }
 
 [data-testid="stMetricValue"] {
-    color: #FFFFFF !important;
+    color: #FFFFFFFF !important;
 }
 
 </style>
