@@ -54,38 +54,28 @@ if st.button("Predict Weather"):
     )
 import streamlit as st
 st.markdown("""
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+st.subheader("🌡️ Enter Weather Details")
 
-.stApp {
-    background: linear-gradient(207deg, #071A36, #173B65);
-    color: #FFFFFF;
-}
+temperature = st.number_input(
+    "🌡️ Temperature (°C)",
+    min_value=-10.0,
+    max_value=60.0,
+    value=23.0,
+    help="Enter the current temperature in degrees Celsius."
+)
 
-html, body, [class*="css"] {
-    font-family: 'Poppins', sans-serif;
-    color: #FFFFF !important;
-}
+humidity = st.number_input(
+    "💧 Humidity (%)",
+    min_value=0,
+    max_value=100,
+    value=90,
+    help="Enter humidity from 0% to 100%."
+)
 
-h1, h2, h3, p, label, span {
-    color: #FFFFFFF !important;
-}
-
-.stNumberInput input {
-    background-color: #FFFFFF !important;
-    color: #071A36 !important;
-}
-
-.stButton button {
-    background-color: #2196F3 !important;
-    color: #FFFFFF !important;
-    border-radius: 12px;
-    font-weight: 600;
-}
-
-[data-testid="stMetricValue"] {
-    color: #FFFFFFFF !important;
-}
-
-</style>
-""", unsafe_allow_html=True)
+wind_speed = st.number_input(
+    "💨 Wind Speed (km/h)",
+    min_value=0.0,
+    max_value=300.0,
+    value=15.0,
+    help="Enter wind speed in kilometres per hour."
+)
