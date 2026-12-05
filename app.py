@@ -4,7 +4,8 @@ st.set_page_config(
     page_title="AI Weather Prediction Bot",
     page_icon="🌦️"
 )
-# Dusk Gradient Theme
+
+# Keep the existing Dusk Gradient Background
 st.markdown("""
 <style>
 .stApp {
@@ -24,7 +25,7 @@ st.markdown("""
 }
 
 h1, h2, h3, p, label, .stMarkdown {
-    color: white !important;
+    color: #40E0D0 !important;
 }
 
 .stNumberInput input {
@@ -50,6 +51,7 @@ h1, h2, h3, p, label, .stMarkdown {
 }
 </style>
 """, unsafe_allow_html=True)
+
 st.title("🌦️ AI Weather Prediction Bot")
 st.write("Enter the current weather details below.")
 
